@@ -14,14 +14,19 @@
 # Provider Options
 * Cloud managed infrastructure (API gateway, EC2, S3, RDS, etc.)
   * Pros
+    * We can focus on building the app
+    * Most "real world", if we want that experience
   * Cons
-* Cloud bare infrastructure (Everything hosted on EC2)
+    * Most expensive after taking advantage of free tiers
+* Cloud bare infrastructure (Everything hosted on a virtual server on AWS/GCP/Azure/Digital Ocean/etc.)
   * Pros
+    * Cheaper option once free tier is depleted, if keeping it running long term
   * Cons
-* Digital Ocean (possibly with [https://auth0.com/blog/hosting-applications-using-digitalocean-and-dokku/](Dokku))
+    * Manual setup
+    * Complexity
+* App stack Huroku
   * Pros
+    * Easy
   * Cons
-* Huroku
-  * Pros
-  * Cons
+    * Free tier limited to 512MB RAM per container - probably not enough for Java app with a recommendation engine
 * ???
