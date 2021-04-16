@@ -3,11 +3,16 @@
 * Ability to run Java backend
 * Postgres or similar DB
 * Integration with GitHub Actions
-* (Optional) Object storage for thumbnails
-* (Optional) Provider managed SSL
+* Built in infra monitoring
+
+# Nice to haves
+* Built in app monitoring and log aggregation
+* Built in, or easy integration with, authentication provider
+* Object storage for thumbnails -- possibly could be used to serve static website files
+* Provider managed SSL
 
 # Provider Options
 * AWS/GCP/Azure
-* Digital Ocean
+* Digital Ocean (possibly with [https://auth0.com/blog/hosting-applications-using-digitalocean-and-dokku/](Dokku))
 * Huroku
 * ???
