@@ -13,7 +13,7 @@
 * Provider managed SSL
 
 # Provider Options
-* Cloud managed infrastructure (API gateway, EC2, S3, RDS, etc.)
+* Cloud managed infrastructure (VM (Java), S3 (React app and thumbnail storage), RDS, VPC networking)
   * Pros
     * We can focus on building the app
     * Most "real world", if we want that experience
@@ -24,7 +24,6 @@
     * Cheaper option once free tier is depleted, if keeping it running long term
   * Cons
     * Manual setup
-    * Complexity
 * App stack Huroku
   * Pros
     * Easy
