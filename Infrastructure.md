@@ -15,17 +15,17 @@
 # Provider Options
 * Cloud managed infrastructure (VM (Java), S3 (React app and thumbnail storage), RDS, VPC networking)
   * Pros
-    * We can focus on building the app
-    * Most "real world", if we want that experience
-    * Could utilize built-in monitoring (CloudTrail, et al)
+    * Most "real world" if we want to experience being cloud-native 
+    * Built-in monitoring (CloudTrail, et al)
   * Cons
     * Most expensive after taking advantage of free tiers
-    * Would need to host dashboard options
+    * Higher learning curve than something like Heroku
 * Cloud bare infrastructure (Everything hosted on a virtual server on AWS/GCP/Azure/Digital Ocean/etc.)
   * Pros
     * Cheaper option once free tier is depleted, if keeping it running long term
   * Cons
     * Manual setup
+    * Highest learning curve for those that aren't familiar with linux administration
 * App stack on something like Huroku
   * Pros
     * Easy
