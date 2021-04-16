@@ -24,11 +24,15 @@
     * Cheaper option once free tier is depleted, if keeping it running long term
   * Cons
     * Manual setup
-* App stack Huroku
+* App stack on something like Huroku
   * Pros
     * Easy
+    * Tons of plugins
   * Cons
-    * Free tier limited to 512MB RAM per container - probably not enough for Java app with a recommendation engine
+    * Free tier limited to 512MB RAM per container
+      * Probably not enough for RESTful Java app with a recommendation engine
+      * Might get around this by splitting recommendation engine int own VM... but still would be pushing it
+    * DB limited to 10k rows (should be plenty for class tho...)
 * ???
 
 # Other Thoughts
