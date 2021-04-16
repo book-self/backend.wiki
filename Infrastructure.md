@@ -17,8 +17,10 @@
   * Pros
     * We can focus on building the app
     * Most "real world", if we want that experience
+    * Could utilize built-in monitoring (CloudTrail, et al)
   * Cons
     * Most expensive after taking advantage of free tiers
+    * Would need to host dashboard options
 * Cloud bare infrastructure (Everything hosted on a virtual server on AWS/GCP/Azure/Digital Ocean/etc.)
   * Pros
     * Cheaper option once free tier is depleted, if keeping it running long term
@@ -27,7 +29,7 @@
 * App stack on something like Huroku
   * Pros
     * Easy
-    * Tons of plugins
+    * Tons of plugins including custom app metrics, dashboards, authentication
   * Cons
     * Free tier limited to 512MB RAM per container
       * Probably not enough for RESTful Java app with a recommendation engine
