@@ -1,6 +1,7 @@
 # Requirements
 * Free or really cheap
 * Ability to run Java backend
+* Ability to serve React app (i.e., static site hosting)
 * Postgres or similar DB
 * Integration with GitHub Actions
 * Built in infra monitoring
