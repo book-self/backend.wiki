@@ -12,7 +12,16 @@
 * Provider managed SSL
 
 # Provider Options
-* AWS/GCP/Azure
+* Cloud managed infrastructure (API gateway, EC2, S3, RDS, etc.)
+** Pros
+** Cons
+* Cloud bare infrastructure (Everything hosted on EC2)
+** Pros
+** Cons
 * Digital Ocean (possibly with [https://auth0.com/blog/hosting-applications-using-digitalocean-and-dokku/](Dokku))
+** Pros
+** Cons
 * Huroku
+** Pros
+** Cons
 * ???
