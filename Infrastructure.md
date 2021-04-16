@@ -31,3 +31,6 @@
   * Cons
     * Free tier limited to 512MB RAM per container - probably not enough for Java app with a recommendation engine
 * ???
+
+# Other Thoughts
+* Monitoring infrastructure can be spun up for class and then killed after we're done, saving on costs
